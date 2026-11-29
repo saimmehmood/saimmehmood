@@ -6,7 +6,7 @@
 <!-- Typing animation -->
 <p align="center">
   <a href="https://github.com/saimmehmood">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=ML+Platform+Engineer+%40+Apple+(contract);Building+AI+agents+that+actually+ship;Voice+agents+%E2%80%A2+LLM+tooling+%E2%80%A2+ML+pipelines;MSc+Computer+Science+%40+York+University;Based+in+Toronto%2C+Canada+%F0%9F%87%A8%F0%9F%87%A6;Open+to+new+opportunities!" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=Senior+AI%2FML+Engineer+%40+Apple+(contract);Building+AI+agents+that+actually+ship;Voice+agents+%E2%80%A2+LLM+tooling+%E2%80%A2+ML+pipelines;MSc+Computer+Science+%40+York+University;Based+in+Toronto%2C+Canada+%F0%9F%87%A8%F0%9F%87%A6;Open+to+new+opportunities!" alt="Typing SVG" />
   </a>
 </p>
 
@@ -24,7 +24,7 @@
 
 ```python
 class SaimMehmood:
-    role       = "ML Platform Engineer @ Apple (contract, Jun 2026 – present)"
+    role       = "Senior AI/ML Engineer @ Apple (contract, Jun 2026 – present)"
     location   = "Toronto, Canada 🇨🇦"
     education  = "MSc Computer Science, York University"
     focus      = ["ML platform engineering", "LLM agents", "Infrastructure correctness", "Spatial data mining"]
@@ -34,7 +34,7 @@ class SaimMehmood:
     open_to    = "Full-time roles & interesting collaborations"
 ```
 
-## 💼 Now: ML Platform Engineer @ Apple
+## 💼 Now: Senior AI/ML Engineer @ Apple
 
 <p>
   <img src="https://img.shields.io/badge/PRs_authored-214-2a78d6?style=flat-square" alt="214 PRs authored"/>
