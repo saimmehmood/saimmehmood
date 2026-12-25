@@ -6,7 +6,7 @@
 <!-- Typing animation -->
 <p align="center">
   <a href="https://github.com/saimmehmood">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=Senior+AI%2FML+Engineer+%40+Apple+(contract);Building+AI+agents+that+actually+ship;Voice+agents+%E2%80%A2+LLM+tooling+%E2%80%A2+ML+pipelines;MSc+Computer+Science+%40+York+University;Based+in+Toronto%2C+Canada+%F0%9F%87%A8%F0%9F%87%A6;Open+to+new+opportunities!" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=800&lines=Senior+AI%2FML+Engineer+%40+The+Home+Depot+(contract);Building+AI+agents+that+actually+ship;Voice+agents+%E2%80%A2+LLM+tooling+%E2%80%A2+ML+pipelines;MSc+Computer+Science+%40+York+University;Based+in+Toronto%2C+Canada+%F0%9F%87%A8%F0%9F%87%A6;Open+to+new+opportunities!" alt="Typing SVG" />
   </a>
 </p>
 
@@ -24,7 +24,7 @@
 
 ```python
 class SaimMehmood:
-    role       = "Senior AI/ML Engineer @ Apple (contract, Jun 2026 – present)"
+    role       = "Senior AI/ML Engineer @ The Home Depot (contract, Dec 2026 – present)"
     location   = "Toronto, Canada 🇨🇦"
     education  = "MSc Computer Science, York University"
     focus      = ["ML platform engineering", "LLM agents", "Infrastructure correctness", "Spatial data mining"]
@@ -34,7 +34,17 @@ class SaimMehmood:
     open_to    = "Full-time roles & interesting collaborations"
 ```
 
-## 💼 Now: Senior AI/ML Engineer @ Apple
+## 💼 Now: Senior AI/ML Engineer @ The Home Depot
+
+I'm building AI agents that speed up testing for large, multi-team releases (contract, December 2026 to now).
+
+- 🧪 **Test-planning agent.** It turns project documents into runnable test plans, with a person approving each step.
+- 🔎 **Failure-triage agent.** It investigates failed tests using logs and traces.
+- 🛡️ **Evaluation and safety checks.** I'm setting up test cases, accuracy targets, time and cost limits, and read-only access to test environments.
+
+Built with Google ADK, Google Cloud Run and Claude Code.
+
+## 🍎 Previously: Senior AI/ML Engineer @ Apple
 
 <p>
   <img src="https://img.shields.io/badge/PRs_authored-214-2a78d6?style=flat-square" alt="214 PRs authored"/>
@@ -43,7 +53,7 @@ class SaimMehmood:
   <img src="https://img.shields.io/badge/dead_code_removed-~31k_lines-4a3aa7?style=flat-square" alt="~31k lines removed"/>
 </p>
 
-I work on internal AI/ML data infrastructure (contract, June 2026 to now). The common thread is **catching silent failures**, where a system reports success but quietly did the wrong thing.
+I worked on internal AI/ML data infrastructure (contract, June to December 2026). The common thread was **catching silent failures**, where a system reports success but quietly did the wrong thing.
 
 - 🤖 **Built an LLM advisory agent.** On an internal time-series forecasting platform, it recommends a forecasting model for a team's data and declines when the data can't support a recommendation. I built the pipeline, the chat UI, and mutual-TLS service authentication from inside Ray Serve.
 - 🧹 **Ran a tech-debt audit.** It removed ~27% of a repo (~31k lines of dead code) across five reviewed PRs. I proved the built images were byte-identical before and after. I was also the #2 reviewer of 10 engineers on that repo.
