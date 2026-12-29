@@ -82,22 +82,22 @@ I worked on internal AI/ML data infrastructure (contract, June to December 2026)
 
 <p align="center">
   <a href="https://github.com/saimmehmood/pharmacy-appointment-agent">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=saimmehmood&repo=pharmacy-appointment-agent&theme=tokyonight&hide_border=true" alt="pharmacy-appointment-agent" />
+    <img src="./cards/pharmacy-appointment-agent.svg" alt="pharmacy-appointment-agent" />
   </a>
   <a href="https://github.com/saimmehmood/semantic_relationships">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=saimmehmood&repo=semantic_relationships&theme=tokyonight&hide_border=true" alt="semantic_relationships" />
+    <img src="./cards/semantic_relationships.svg" alt="semantic_relationships" />
   </a>
   <a href="https://github.com/saimmehmood/covid_19_risk">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=saimmehmood&repo=covid_19_risk&theme=tokyonight&hide_border=true" alt="covid_19_risk" />
+    <img src="./cards/covid_19_risk.svg" alt="covid_19_risk" />
   </a>
   <a href="https://github.com/saimmehmood/Towards-Moving-Scientific-Applications-in-the-Cloud">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=saimmehmood&repo=Towards-Moving-Scientific-Applications-in-the-Cloud&theme=tokyonight&hide_border=true" alt="Towards-Moving-Scientific-Applications-in-the-Cloud" />
+    <img src="./cards/Towards-Moving-Scientific-Applications-in-the-Cloud.svg" alt="Towards-Moving-Scientific-Applications-in-the-Cloud" />
   </a>
   <a href="https://github.com/saimmehmood/ExpertDeveloperRecommendation">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=saimmehmood&repo=ExpertDeveloperRecommendation&theme=tokyonight&hide_border=true" alt="ExpertDeveloperRecommendation" />
+    <img src="./cards/ExpertDeveloperRecommendation.svg" alt="ExpertDeveloperRecommendation" />
   </a>
   <a href="https://github.com/saimmehmood/ghusul_app">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=saimmehmood&repo=ghusul_app&theme=tokyonight&hide_border=true" alt="ghusul_app" />
+    <img src="./cards/ghusul_app.svg" alt="ghusul_app" />
   </a>
 </p>
 
@@ -141,11 +141,6 @@ I worked on internal AI/ML data infrastructure (contract, June to December 2026)
 </details>
 
 ## 📊 GitHub stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=saimmehmood&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=saimmehmood&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-</p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=saimmehmood&theme=tokyonight&hide_border=true" alt="GitHub streak" />
